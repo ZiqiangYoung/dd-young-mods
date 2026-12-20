@@ -1,3 +1,10 @@
-*.png binary
+# Preserve the byte counts recorded in modfiles.txt.
 *.json -text
+*.xml -text
+*.darkest -text
+*.atlas -text
 modfiles.txt -text
+
+*.png binary
+*.skel binary
+*.bank binary
