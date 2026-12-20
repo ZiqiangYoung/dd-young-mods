@@ -1,0 +1,2 @@
+shared/scars_of_defeat.rules.json 171
+preview_icon.png 83322

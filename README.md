@@ -9,6 +9,7 @@
 | MOD | 简介 |
 | --- | --- |
 | [Party Names Compatibility](mods/Party-Names-Compatibility/README.md) | 保留仅含本体职业的官方队伍名称，移除需要 DLC 职业的队伍名称。 |
+| [Scars of Defeat](mods/Scars-of-Defeat/README.md) | 任务成功时不获得任何怪癖，失败或撤退时仅按原版概率获得负面怪癖。 |
 
 ## 使用方法
 
