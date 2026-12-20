@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort>Heroes gain no quirks on quest success and no positive quirks on failure or retreat. Negative quirk chances on failure or retreat and all other quirk sources stay unchanged.</ItemDescriptionShort>
+	<ModDataPath/>
+	<Title>Scars of Defeat</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>private</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>1</VersionMajor>
+	<VersionMinor>0</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Gameplay Tweaks</Tags>
+	</Tags>
+	<ItemDescription>Heroes gain neither positive nor negative quirks for completing a quest successfully. If they fail or retreat, they gain no positive quirks and keep the vanilla chances of gaining negative quirks. All other quirk sources, including curios, stress relief, and starting quirks, remain unchanged.</ItemDescription>
+	<PublishedFileId/>
+</project>
