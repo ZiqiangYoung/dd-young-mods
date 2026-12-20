@@ -1,9 +1,19 @@
-# 本体职业队伍名称兼容补丁
+# dd-young-mods
 
-补丁保留仅含本体职业的官方队伍名称。实际 MOD 目录是 `Party-Names-Compatibility/`，其中包含 `project.xml`、`modfiles.txt` 和队伍名称表。仓库顶层的 Git 配置和说明文件无需安装。
+这是个人《暗黑地牢》（Darkest Dungeon）MOD 仓库。
 
-## 安装
+`.git` 仅位于仓库根目录。仓库的 `mods/` 与游戏的 `mods/` 目录结构一致，每个子目录都是一个可独立安装的 MOD，不含 `.git`。
 
-退出游戏后，将整个 `Party-Names-Compatibility/` 目录复制到游戏的 `mods/` 目录下。随后在模组管理器中扫描并启用 `Party_Names_Compatibility`。
+## MOD 列表
 
-参见 [MOD 说明中的完整数据与实机验证记录](Party-Names-Compatibility/README.md)。
+| MOD | 简介 |
+| --- | --- |
+| [Party Names Compatibility](mods/Party-Names-Compatibility/README.md) | 保留仅含本体职业的官方队伍名称，移除需要 DLC 职业的队伍名称。 |
+
+## 使用方法
+
+1. 使用 `git clone` 克隆仓库，安装前先退出游戏。
+2. 将仓库 `mods/` 下所需的 MOD 目录整体复制到游戏的 `mods/` 目录下，或在游戏的 `mods/` 下创建指向该 MOD 目录的符号链接。
+3. 在模组管理器中扫描并启用该 MOD。
+
+仓库根目录下的文件无需安装。
